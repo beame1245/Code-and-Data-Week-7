@@ -39,6 +39,19 @@ Exit code: 0
 
 ===== code/05_tree.py =====
 Accuracy: 0.933
+|--- rong_canh <= 0.70
+|   |--- class: 0
+|--- rong_canh >  0.70
+|   |--- rong_canh <= 1.55
+|   |   |--- dai_canh <= 4.95
+|   |   |   |--- class: 1
+|   |   |--- dai_canh >  4.95
+|   |   |   |--- class: 2
+|   |--- rong_canh >  1.55
+|   |   |--- dai_canh <= 4.85
+|   |   |   |--- class: 1
+|   |   |--- dai_canh >  4.85
+|   |   |   |--- class: 2
 Exit code: 0
 
 ===== code/06_kmeans_scratch.py =====
@@ -100,8 +113,8 @@ Kich thuoc anh: (8, 8) -> ban do dac trung: (6, 6)
  [-17 -35 -35  42  52   5]
  [ -5 -42 -42  30  46  14]
  [ -2 -17 -34 -18  26  35]
- [ -8  -5 -11 -41  -7 46]
- [-23 -21  -1 -26  -2  47]]]
+ [ -8  -5 -11 -41  -7  46]
+ [-23 -21  -1 -26  -2  47]]
 Exit code: 0
 
 ===== code/14_regularization.py =====
