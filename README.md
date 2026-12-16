@@ -10,6 +10,7 @@ Repository chứa 14 chương trình Python gốc theo thứ tự slide, một c
 - `gen_data.py`: sinh lại dữ liệu tổng hợp với seed cố định và tái tạo CSV Iris.
 - `run_all.py`: chạy trình sinh dữ liệu và lần lượt 15 chương trình.
 - `results/run_all.txt`: log của lần chạy kiểm thử đã ghi nhận.
+- `notebooks/Bai_7_Run_Results.ipynb`: notebook Colab/Jupyter có các câu lệnh và log kết quả chạy đã ghi nhận.
 - `REPORT.md`: báo cáo kết quả, so sánh mô hình và trả lời câu hỏi thảo luận.
 
 ## Yêu cầu
@@ -21,6 +22,10 @@ Cài thư viện:
 ```bash
 python -m pip install -r requirements.txt
 ```
+
+## Mở notebook có câu lệnh và kết quả
+
+Mở [`notebooks/Bai_7_Run_Results.ipynb`](notebooks/Bai_7_Run_Results.ipynb) trực tiếp trong GitHub hoặc mở bằng Google Colab. Notebook có lệnh clone repository, cài thư viện và chạy toàn bộ chương trình; cell chạy có lưu log kết quả của lần kiểm thử đã ghi nhận. Có thể chạy lại cell cuối để tạo kết quả mới.
 
 ## Chạy toàn bộ bài
 
